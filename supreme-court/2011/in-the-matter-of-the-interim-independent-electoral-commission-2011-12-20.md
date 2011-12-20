@@ -2,9 +2,9 @@
 
 Supreme Court of Kenya · Advisory Opinion · delivered 2011-12-20
 
-Source: <https://supremecourt.judiciary.go.ke/wp-content/uploads/2026/07/In-the-Matter-of-the-Interim-Independent-Electoral-Commission-Reference-No.-2-of-2011-20th-December-2011-Advisory-Opinion-1-1.pdf> (from <https://supremecourt.judiciary.go.ke/documents/in-the-matter-of-the-interim-independent-electoral-commission-sc-reference-no-2-of-2011-20th-december-2011-advisory-opinion-2/>)
+Source: <https://supremecourt.judiciary.go.ke/wp-content/uploads/2026/07/In-the-Matter-of-the-Interim-Independent-Electoral-Commission-Reference-No.-2-of-2011-20th-December-2011-Advisory-Opinion-.pdf> (from <https://supremecourt.judiciary.go.ke/documents/in-the-matter-of-the-interim-independent-electoral-commission-sc-reference-no-2-of-2011-20th-december-2011-advisory-opinion/>)
 
-Bench: Hon . Justice P. K. Tunoi SCJ; Hon. Justice (Dr) Smokin Wanjala SCJ; Hon. Justice J. B. Ojwang SCJ; Hon. Justice M. K. Ibrahim SCJ; Hon. Justice Willy Mutunga CJ and P; Hon. Lady Justice Nancy Barasa DCJ and VP
+Bench: Hon . Justice P. K. Tunoi SCJ; Hon. Justice (Dr) Smokin Wanjala SCJ; Hon. Justice J. B. Ojwang SCJ; Hon. Justice M. K. Ibrahim SCJ; Hon. Justice Willy Mutunga CJ and P; Hon. Lady Justice N. Ndungu SCJ; Hon. Lady Justice Nancy Barasa DCJ and VP
 ---
 
 REPUBLIC OF KENYA
