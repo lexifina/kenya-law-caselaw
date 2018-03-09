@@ -2,7 +2,7 @@
 
 Supreme Court of Kenya · Advisory Opinion · delivered 2018-03-09
 
-Source: <https://supremecourt.judiciary.go.ke/wp-content/uploads/2026/07/In-the-Matter-of-an-Application-by-The-Speaker-County-Assembly-of-Embu-SC-Reference-No.-1-of-2015-9th-March-2018-Advisory-Opinion-2-1.pdf> (from <https://supremecourt.judiciary.go.ke/documents/in-the-matter-of-an-application-by-the-speaker-county-assembly-of-embu-sc-reference-no-1-of-2015-9th-march-2018-advisory-opinion-2-2/>)
+Source: <https://supremecourt.judiciary.go.ke/wp-content/uploads/2026/07/In-the-Matter-of-an-Application-by-The-Speaker-County-Assembly-of-Embu-SC-Reference-No.-1-of-2015-9th-March-2018-Advisory-Opinion-2.pdf> (from <https://supremecourt.judiciary.go.ke/documents/in-the-matter-of-an-application-by-the-speaker-county-assembly-of-embu-sc-reference-no-1-of-2015-9th-march-2018-advisory-opinion-2/>)
 
 Bench: Hon. Justice (Dr) Smokin Wanjala SCJ; Hon. Justice I. Lenaola SCJ; Hon. Justice J. B. Ojwang SCJ; Hon. Justice M. K. Ibrahim SCJ; Hon. Lady Justice N. Ndungu SCJ
 ---
