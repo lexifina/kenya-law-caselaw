@@ -1,10 +1,8 @@
-# Director of Public Prosecutions v Eng. Michael Sistu Mwaura Kamau & Others – SC  Petition of Appeal No. 18 of 2019 (Ruling) (23rd September 2020)
+# Director of Public Prosecutions v Eng. Michael Sistu Mwaura Kamau & Others – Supreme Court – Petition of Appeal No. 18 of 2019 (Ruling) (23rd September 2020)
 
 Supreme Court of Kenya · Ruling · delivered 2020-09-23
 
-Source: <https://supremecourt.judiciary.go.ke/wp-content/uploads/2026/07/Director-of-Public-Prosecutions-v-Eng.-Michael-Sistu-Mwaura-Kamau-Others-SC-Petition-of-Appeal-No.-18-of-2019-Ruling-23rd-September-2020.pdf> (from <https://supremecourt.judiciary.go.ke/documents/director-of-public-prosecutions-v-eng-michael-sistu-mwaura-kamau-others-sc-petition-of-appeal-no-18-of-2019-ruling-23rd-september-2020/>)
-
-Bench: Hon. Justice (Dr) Smokin Wanjala SCJ; Hon. Justice I. Lenaola SCJ; Hon. Justice M. K. Ibrahim SCJ; Hon. Lady Justice N. Ndungu SCJ; Hon. Lady Justice P. Mwilu DCJ and VP
+Source: <https://supremecourt.judiciary.go.ke/wp-content/uploads/2026/06/Director-of-Public-Prosecutions-v-Eng.-Michael-Sistu-Mwaura-Kamau-Others-Supreme-Court-Petition-of-Appeal-No.-18-of-2019-Ruling-23rd-September-2020.pdf> (from <https://supremecourt.judiciary.go.ke/documents/director-of-public-prosecutions-v-eng-michael-sistu-mwaura-kamau-others-supreme-court-petition-of-appeal-no-18-of-2019-ruling-23rd-september-2020/>)
 ---
 
 Petition of Appeal No.18 of 2019 -1-
