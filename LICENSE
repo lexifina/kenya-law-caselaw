@@ -1,0 +1,9 @@
+﻿The decisions come from the Supreme Court of Kenya's own site, https://supremecourt.judiciary.go.ke
+(retrieved 2026-11-26), where the Court publishes them for public access; credit: the Supreme Court of Kenya.
+
+Changes made by Lexifina: each decision's PDF text layer was converted to Markdown (page numbers and running
+heads left out); the wording was not changed. Protected cases (children, sexual offences, family) and
+anonymised decisions were left out.
+
+Lexifina's own contributions (the arrangement, commit messages and tools) are dedicated to the public domain
+under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/legalcode
