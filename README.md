@@ -1,4 +1,4 @@
-﻿# Kenya: case law (private)
+﻿# Kenya: case law
 
 Decisions of the Supreme Court of Kenya as a git history: one file per decision (`supreme-court/<year>/<case>-<date>.md`), one commit per decision at noon, Africa/Nairobi, on the day it was delivered, with the `Decided:` day, the case, its outcome and the source PDF's address and sha256 as commit trailers.
 
